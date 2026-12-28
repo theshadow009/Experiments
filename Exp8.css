@@ -1,0 +1,45 @@
+.container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  padding: 30px;
+  border: 2px solid #333;
+  background-color: #ffffff;
+}
+
+.inner {
+  background-color: #ffffff;
+  width: 200px;
+  padding: 25px 15px;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.name {
+  width: 65px;
+  height: 65px;
+  background-color: #007bff;
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: bold;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 15px auto;
+}
+.name h3 {
+  font-size: 16px;
+  color: #222222;
+  margin-bottom: 8px;
+}
+
+.inner p {
+  font-size: 13px;
+  color: #666666;
+  line-height: 1.5;
+}
