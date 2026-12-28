@@ -1,0 +1,62 @@
+
+header {
+    background-color: #222;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+.right {
+    display: flex;
+    gap: 25px;
+}
+
+.right a {
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+.home {
+    padding: 5px 0;
+}
+
+.home h2 {
+    font-size: 25px;
+}
+
+.home p {
+    font-size: 17px;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+        width: 45%;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+}
